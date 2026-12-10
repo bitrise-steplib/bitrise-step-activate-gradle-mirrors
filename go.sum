@@ -1,5 +1,5 @@
-github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.22.0 h1:mPWCa6eTg1EF83J/kvXEX9lZZE2xqCQvX1XIBb+B2JI=
-github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.22.0/go.mod h1:sYxq+q/zqj+hNaTJKQPBur1yVbT1pCojibHQS2+tf6U=
+github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.23.0 h1:o9k9QXEieZjXH6wBBLP9medQQqi6XCoV1tb/+oF1kh0=
+github.com/bitrise-io/bitrise-build-cache-cli/v3 v3.23.0/go.mod h1:Iz9dCvIxyC2fXcmuD47vPLnLCNdXRcXqcyyPw9cqKaE=
 github.com/bitrise-io/go-steputils/v2 v2.0.0-alpha.61 h1:XWyjoBM42lGJRxqfLcXjKJkVw22r5zpM2Vj+3H+sGHY=
 github.com/bitrise-io/go-steputils/v2 v2.0.0-alpha.61/go.mod h1:XrqiAQ3NY/T3gC50n7jCthpkYF8o9zDtwPDqy59pbKo=
 github.com/bitrise-io/go-utils/v2 v2.0.0-alpha.40 h1:9KSK/hyGyT333ts0v3jrBhPSbHXJLVothHFu4/JU56o=
